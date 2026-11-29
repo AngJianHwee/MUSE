@@ -12,6 +12,8 @@ pinned: false
 
 A clean, modular implementation of Twitter sentiment analysis with training, inference, and a Gradio web interface with **MCP (Model Context Protocol) support**.
 
+![demo](demo.png)
+
 ## Connecting to MCP Server
 
 **For Claude Desktop** (add to `claude_desktop_config.json`):

@@ -58,6 +58,10 @@ paths:
   best_ensemble_model: "best_ensemble.pkl"
   preprocessor_path: "preprocessor.pkl"
 
+mlflow:
+  tracking_uri: "sqlite:///mlflow.db"
+  experiment_name: "Twitter_Sentiment_Analysis"
+
 gradio:
   title: "Twitter Sentiment Analysis"
   description: "Enter a tweet to analyze its sentiment (Positive, Negative, Neutral)"
